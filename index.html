@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cumpărături</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Cumpărături">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#2f5d46">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADrklEQVR4Xu3cMVIbWxRFUeHyfMgVEjAEIhiBx+MZOPIgHDIuB11FUYCkdxq17n3SWrH8C1qH/YRQ/7v7l8cdfOWHy8IhxoFxkFMOlIOccqAc5JQD5SCnHCgHOeVAOcgpB8pBTjlQDnLKgXKQUw6Ug5xyoBzklAPlIKccKAc55UA5yCkHykFOOVAOcj/zf7Kh199/NvyvT2L/67nJV3rX5H/7ZBYfdJhI/TjM4ojaiRS/ILWM42qvT+U4ar/zWRRepbJxFH7P06m6VmXjoL+acVT9KMyr5IrVjIMpFIyj5IfgClz+uhWMg1kYBwcZB8ZBTjlQDnLKgXKQUw6Ug5xyoBzklAPlIKccXHs5aj/Cf6163fH2pcEnfv/r+fIfh7lu3Y+VwWUsogdzUutxpE+2cpzXBMfKbnfwWU/X8/f133kv33c87R++888vYI5xjDiejVazWCxfUueJtD5WjkuzQWqOcXzeQbSMhtl40/lrm2McfhMpMc043u8jygarTfaCdN0snvYPbevtBelWvLGxqTmOlS9HEC3jaf/Q7We04Zf0wRzHypenyYojpts+mmtdjvE2jD+Sca3HceSN8/csYyMTHCue+yrdy0Eh4+Ag48A4yCkHykFOOVAOcsrBtZdjxR/hOGmCt88Hn3h3vJ1d92NlcBmL6MGc1Hoc6ZPtT3TnNcGx4o63KnOMY4Q73s6u9bFyXHrokJpjHO54KzHHOPwmUmKacbjj7fIme0G67nWGO97Wmakcn3ljY1NzjMMdbyXmOFbc8VaidTnGT43xRzKu9Tjc8VZrgmNFFap0LweFjIODjAPjIKccKAc55UA5yCkHykFugrfPT37Ax/vrG+l+rJxcho+Xbqf1OEaWsRh/JOMmOFaO/+E+mkX04K31Pw3nGMf3tZrF+9p1nkjrY4VaNzGOhtl40/lru4lxsI5xcNBNjKPzi77OX9tNjIN1buVX2eUHtNWrv87NWMwxjnM9qf2fj1ZaHyvjz+X4IxnXehzueKs1wbGiClW6l4NCxsFtvwnGOsqBcpBTDpSDnHKgHOSUg07lONefWG/N5a+bctCpHN0+dDOFy2djt1MOupVDPCIl2SguR9X3PJfCq1T8grTwO59C7fW5u3957HCZfNzrg9pZLLqMY2EirV6N9RoHrRS/5qAz4+Ag48A4yCkHykFOOVAOcsqBcpBTDpSDnHKgHOSUA+UgpxwoBznlQDnIKQfKQU45UA5yyoFykFMOlIOccqAc5JQD5SD3H+zu1Wg78SRSAAAAAElFTkSuQmCC">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADrklEQVR4Xu3cMVIbWxRFUeHyfMgVEjAEIhiBx+MZOPIgHDIuB11FUYCkdxq17n3SWrH8C1qH/YRQ/7v7l8cdfOWHy8IhxoFxkFMOlIOccqAc5JQD5SCnHCgHOeVAOcgpB8pBTjlQDnLKgXKQUw6Ug5xyoBzklAPlIKccKAc55UA5yCkHykFOOVAOcj/zf7Kh199/NvyvT2L/67nJV3rX5H/7ZBYfdJhI/TjM4ojaiRS/ILWM42qvT+U4ar/zWRRepbJxFH7P06m6VmXjoL+acVT9KMyr5IrVjIMpFIyj5IfgClz+uhWMg1kYBwcZB8ZBTjlQDnLKgXKQUw6Ug5xyoBzklAPlIKccXHs5aj/Cf6163fH2pcEnfv/r+fIfh7lu3Y+VwWUsogdzUutxpE+2cpzXBMfKbnfwWU/X8/f133kv33c87R++888vYI5xjDiejVazWCxfUueJtD5WjkuzQWqOcXzeQbSMhtl40/lrm2McfhMpMc043u8jygarTfaCdN0snvYPbevtBelWvLGxqTmOlS9HEC3jaf/Q7We04Zf0wRzHypenyYojpts+mmtdjvE2jD+Sca3HceSN8/csYyMTHCue+yrdy0Eh4+Ag48A4yCkHykFOOVAOcsrBtZdjxR/hOGmCt88Hn3h3vJ1d92NlcBmL6MGc1Hoc6ZPtT3TnNcGx4o63KnOMY4Q73s6u9bFyXHrokJpjHO54KzHHOPwmUmKacbjj7fIme0G67nWGO97Wmakcn3ljY1NzjMMdbyXmOFbc8VaidTnGT43xRzKu9Tjc8VZrgmNFFap0LweFjIODjAPjIKccKAc55UA5yCkHykFugrfPT37Ax/vrG+l+rJxcho+Xbqf1OEaWsRh/JOMmOFaO/+E+mkX04K31Pw3nGMf3tZrF+9p1nkjrY4VaNzGOhtl40/lru4lxsI5xcNBNjKPzi77OX9tNjIN1buVX2eUHtNWrv87NWMwxjnM9qf2fj1ZaHyvjz+X4IxnXehzueKs1wbGiClW6l4NCxsFtvwnGOsqBcpBTDpSDnHKgHOSUg07lONefWG/N5a+bctCpHN0+dDOFy2djt1MOupVDPCIl2SguR9X3PJfCq1T8grTwO59C7fW5u3957HCZfNzrg9pZLLqMY2EirV6N9RoHrRS/5qAz4+Ag48A4yCkHykFOOVAOcsqBcpBTDpSDnHKgHOSUA+UgpxwoBznlQDnIKQfKQU45UA5yyoFykFMOlIOccqAc5JQD5SD3H+zu1Wg78SRSAAAAAElFTkSuQmCC">
+<style>
+:root{--g:#2f5d46;--g2:#3d7a5b;--bg:#f5f2ea;--card:#fffdf8;--ink:#23312a;--mut:#6b776f;--line:#e3ded0;--red:#b3412f}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:560px;margin:0 auto;padding:max(14px,env(safe-area-inset-top)) 14px calc(26px + env(safe-area-inset-bottom))}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:4px 0 12px}
+h1{font-size:22px;margin:0}
+.st{font-size:12px;color:var(--mut);display:flex;align-items:center;gap:6px}
+.dot{width:8px;height:8px;border-radius:50%;background:#bbb;display:inline-block}
+.st[data-s=online] .dot{background:#3aa163}.st[data-s=offline] .dot{background:var(--red)}.st[data-s=pending] .dot,.st[data-s=syncing] .dot{background:#d9a21b}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:9px 14px;font-size:15px}
+.chip.on{background:var(--g);border-color:var(--g);color:#fff}
+.chip.add{border-style:dashed;color:var(--g)}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:10px 14px;font-size:15px}
+.btn.p{background:var(--g);border-color:var(--g);color:#fff}
+.btn.d{color:var(--red)}
+form.row{display:flex;gap:8px;margin:0 0 8px}
+input[type=text],input:not([type]){flex:1;min-width:0;border:1px solid var(--line);background:#fff;border-radius:12px;padding:13px 14px;font-size:17px;color:var(--ink)}
+.sug{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.sug button{border:1px solid var(--line);background:#fff;border-radius:10px;padding:7px 10px;font-size:14px;color:var(--ink)}
+.sug small{color:var(--mut);margin-left:4px}
+.cnt{font-size:13px;color:var(--mut);margin:6px 2px}
+.item{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px}
+.item input{width:22px;height:22px;accent-color:var(--g);flex:none}
+.item span{flex:1;font-size:17px;word-break:break-word}
+.item.done span{text-decoration:line-through;color:var(--mut)}
+.item button{border:0;background:none;color:var(--red);font-size:20px;padding:4px 8px}
+.empty{color:var(--mut);text-align:center;padding:26px 8px}
+.setup{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.setup p{color:var(--mut);margin:.4em 0 12px}
+.err{color:var(--red);font-size:14px;min-height:18px;margin:6px 2px}
+footer{text-align:center;color:var(--mut);opacity:.7;font-size:12px;margin-top:22px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><h1 id="title">Cumpărături</h1><div class="st" id="st" data-s="local"><span class="dot"></span><span id="stt"></span></div></header>
+<div id="app"></div>
+<div class="err" id="err" role="status"></div>
+<footer>Kitchen Hub · creat de Vlad</footer>
+</div>
+<script>
+/* Shared Kitchen Hub shopping client v2: several lists, one private household key. No auth key is embedded. */
+(function(root){
+  const HEX=/^[a-f0-9]{32}$/,SLUG=/^[a-zA-Z0-9_-]{1,40}$/;
+  const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim().replace(/\s+/g,' ');
+  const uid=()=>Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,'0')).join('');
+  const clean=items=>{
+    const m=new Map();
+    for(const x of (Array.isArray(items)?items:[])){
+      if(!x||typeof x.text!=='string')continue;
+      const text=x.text.trim().replace(/\s+/g,' ');
+      if(!text||text.length>150||/[\u0000-\u001f]/.test(text))continue;
+      const key=norm(text),item={id:/^[a-zA-Z0-9_-]+$/.test(String(x.id))?String(x.id):uid(),text,done:!!x.done};
+      if(!m.has(key)||(!item.done&&m.get(key).done))m.set(key,item);
+    }
+    return [...m.values()];
+  };
+  const MAIN='Zilnică';
+  const cleanState=s=>{
+    const lists=[],seen=new Set();
+    for(const l of (Array.isArray(s?.lists)?s.lists:[])){
+      if(!l||!SLUG.test(String(l.id))||seen.has(l.id))continue;
+      const name=String(l.name??'').trim().replace(/\s+/g,' ').slice(0,60);
+      if(!name)continue;
+      seen.add(l.id);lists.push({id:l.id,name});
+    }
+    if(!seen.has('main'))lists.unshift({id:'main',name:MAIN});
+    else lists.sort((a,b)=>(a.id==='main'?0:1)-(b.id==='main'?0:1));
+    const items={};
+    for(const l of lists)items[l.id]=clean(s?.items?.[l.id]);
+    return {lists,items};
+  };
+  const itemOp=(type,list,x)=>({id:uid(),type,list,text:x.text,done:!!x.done});
+  const listOp=(type,id,name)=>({id:uid(),type,list:id,name});
+  const display=(state,ops)=>{
+    const s=cleanState(state),lists=new Map(s.lists.map(l=>[l.id,{...l}])),items={};
+    for(const l of s.lists)items[l.id]=new Map(s.items[l.id].map(x=>[norm(x.text),x]));
+    for(const o of ops){
+      const list=o.list||'main';
+      if(o.type==='list_add'){if(!lists.has(list)){lists.set(list,{id:list,name:o.name});items[list]=new Map();}else lists.get(list).name=o.name;continue;}
+      if(o.type==='list_rename'){if(lists.has(list))lists.get(list).name=o.name;continue;}
+      if(o.type==='list_delete'){if(list!=='main'){lists.delete(list);delete items[list];}continue;}
+      const m=items[list];if(!m)continue;
+      const k=norm(o.text),current=m.get(k);
+      if(o.type==='remove')m.delete(k);
+      else if(o.type==='set'){if(current)m.set(k,{...current,done:o.done});}
+      else if(o.type==='add')m.set(k,{id:current?.id||o.id,text:o.text,done:false});
+      else if(!current)m.set(k,{id:o.id,text:o.text,done:o.done});
+    }
+    const out={lists:[...lists.values()],items:{}};
+    for(const l of out.lists)out.items[l.id]=[...(items[l.id]||new Map()).values()];
+    return cleanState(out);
+  };
+  const compare=(a,b)=>JSON.stringify(cleanState(a))===JSON.stringify(cleanState(b));
+  const exportOps=state=>{
+    const ops=[];
+    for(const l of state.lists){
+      if(l.id==='main'){if(l.name!==MAIN)ops.push(listOp('list_rename','main',l.name));}
+      else ops.push(listOp('list_add',l.id,l.name));
+      for(const x of state.items[l.id]||[])ops.push(itemOp('import',l.id,x));
+    }
+    return ops;
+  };
+  const diff=(prev,cur)=>{
+    const ops=[],pl=new Map(prev.lists.map(l=>[l.id,l])),cl=new Set(cur.lists.map(l=>l.id));
+    for(const l of cur.lists){
+      const p=pl.get(l.id);
+      if(!p){ops.push(listOp('list_add',l.id,l.name));for(const x of cur.items[l.id]||[])ops.push(itemOp(x.done?'import':'add',l.id,x));continue;}
+      if(p.name!==l.name)ops.push(listOp('list_rename',l.id,l.name));
+      const before=new Map((prev.items[l.id]||[]).map(x=>[norm(x.text),x])),after=new Map((cur.items[l.id]||[]).map(x=>[norm(x.text),x]));
+      for(const [k,x] of after){const b=before.get(k);if(!b)ops.push(itemOp(x.done?'import':'add',l.id,x));else if(x.done!==b.done)ops.push(itemOp('set',l.id,x));}
+      for(const [k,x] of before)if(!after.has(k))ops.push(itemOp('remove',l.id,x));
+    }
+    for(const p of prev.lists)if(!cl.has(p.id)&&p.id!=='main')ops.push(listOp('list_delete',p.id));
+    return ops;
+  };
+  function create(opts){
+    const prefix=opts.storagePrefix||'kh.sync.v2.';
+    const storage=opts.storage||root.localStorage;
+    const get=(k,d)=>{try{const v=JSON.parse(storage.getItem(prefix+k));return v===null||v===undefined?d:v}catch{return d}};
+    const put=(k,v)=>{try{storage.setItem(prefix+k,JSON.stringify(v))}catch{}};
+    let key=get('key',''),pending=get('queue',null),last=cleanState(opts.getState()),busy=false,retry=0,started=false,again=false,epoch=0,state='local',error='',retryTimer,relay=null,socket=null,beat,joinTimer,reconnectTimer,reconnectDelay=1000,joined=false,heartbeatRef=null;
+    if(!HEX.test(key)){key='';pending=[]}
+    else if(!Array.isArray(pending)){pending=exportOps(last);put('queue',pending);} // first run with an existing key: upload everything once
+    const status=(s,e='')=>{state=s;error=e;opts.onStatus?.({state,error,paired:!!key,pending:pending.length,live:joined})};
+    function record(){
+      const curr=cleanState(opts.getState());
+      if(key){
+        const changes=diff(last,curr);
+        if(changes.length){pending.push(...changes);put('queue',pending);status('pending');setTimeout(sync,0);}
+      }
+      last=curr;
+    }
+    function pair(code){
+      const value=String(code).trim().toLowerCase();
+      if(!HEX.test(value))throw Error('Cod invalid. Folosește linkul sau codul de 32 de caractere.');
+      if(key===value){sync();return;}
+      if(pending.length&&key)throw Error('Așteaptă sincronizarea modificărilor înainte de a schimba lista.');
+      epoch++;releaseRelay();
+      key=value;last=cleanState(opts.getState());
+      pending=exportOps(last);
+      put('key',key);put('queue',pending);status('pending');sync();
+    }
+    function disconnect(){
+      if(pending.length)throw Error('Există modificări nesincronizate. Încearcă din nou după sincronizare.');
+      epoch++;releaseRelay();key='';pending=[];put('key','');put('queue',[]);status('local');
+    }
+    async function sync(){
+      if(!key)return;if(busy){again=true;return;}
+      clearTimeout(retryTimer);busy=true;const e=epoch,k=key,sent=pending.slice(0,50);
+      try{
+        status(sent.length?'pending':'syncing');
+        const res=await fetch(opts.endpoint,{method:sent.length?'POST':'GET',headers:{Authorization:'Bearer '+k,...(sent.length?{'Content-Type':'application/json'}:{})},body:sent.length?JSON.stringify({ops:sent}):undefined,cache:'no-store',signal:AbortSignal.timeout?AbortSignal.timeout(10000):undefined});
+        if(!res.ok)throw Error('Conexiune indisponibilă ('+res.status+').');
+        const data=await res.json();
+        if(!Array.isArray(data.lists)||!data.items||typeof data.items!=='object')throw Error('Răspuns invalid.');
+        if(e!==epoch)return;
+        const ids=new Set(sent.map(x=>x.id));pending=pending.filter(o=>!ids.has(o.id));put('queue',pending);
+        const remote=display(data,pending), local=cleanState(opts.getState());
+        last=remote;
+        if(!compare(remote,local))opts.setState(JSON.parse(JSON.stringify(remote))); // copy: the page must not share objects with `last`
+        retry=0;status(pending.length?'pending':'online');
+        if(started&&data.realtime)connectRelay(data.realtime);
+      }catch(err){
+        if(e===epoch){retry=Math.min(retry+1,6);status('offline',err?.message||'Fără conexiune');if(started&&pending.length)retryTimer=setTimeout(sync,Math.min(60000,1000*2**retry));}
+      }finally{
+        busy=false;
+        if(e!==epoch&&key)setTimeout(sync,0);
+        else if((again||pending.length)&&retry===0){again=false;setTimeout(sync,0);}else again=false;
+      }
+    }
+    // A lightweight Supabase Broadcast channel: heartbeats keep the socket alive;
+    // only a committed change, a reconnect, or a foreground action fetches the list.
+    function releaseRelay(){
+      clearTimeout(beat);clearTimeout(joinTimer);clearTimeout(reconnectTimer);
+      const old=socket;socket=null;relay=null;joined=false;heartbeatRef=null;
+      if(old)try{old.close()}catch{}
+    }
+    function connectRelay(cfg){
+      if(!started||!key||typeof root.WebSocket!=='function'||!cfg||!/^https:\/\/[a-z0-9]+\.supabase\.co$/.test(cfg.url)||!/^kh-v1-[0-9a-f]{64}$/.test(cfg.topic))return;
+      if(relay?.topic===cfg.topic&&(socket||reconnectTimer))return;
+      relay=cfg;openSocket();
+    }
+    function openSocket(){
+      if(!started||!key||!relay||socket||root.document?.hidden)return;
+      clearTimeout(reconnectTimer);reconnectTimer=null;
+      const cfg=relay,topic='realtime:'+cfg.topic;
+      let ws;
+      try{ws=new root.WebSocket(cfg.url.replace('https:','wss:')+'/realtime/v1/websocket?apikey='+encodeURIComponent(cfg.key)+'&vsn=1.0.0')}
+      catch{scheduleReconnect();return}
+      socket=ws;let ref=1;
+      const send=(topic,event,payload,id,joinRef)=>ws.send(JSON.stringify({topic,event,payload,ref:id,join_ref:joinRef}));
+      function heartbeat(){
+        if(socket!==ws)return;
+        if(heartbeatRef){ws.close();return;}
+        heartbeatRef=String(++ref);send('phoenix','heartbeat',{},heartbeatRef,null);
+        beat=setTimeout(heartbeat,25000);
+      }
+      joinTimer=setTimeout(()=>{if(!joined&&socket===ws)ws.close()},12000);
+      ws.onopen=()=>{if(socket!==ws)return;send(topic,'phx_join',{config:{broadcast:{ack:false,self:false},presence:{enabled:false},postgres_changes:[],private:false},access_token:cfg.key},'1','1');beat=setTimeout(heartbeat,25000)};
+      ws.onmessage=event=>{
+        if(socket!==ws)return;
+        try{
+          const m=JSON.parse(event.data);
+          if(m.topic==='phoenix'&&m.ref===heartbeatRef){heartbeatRef=null;return;}
+          if(m.topic!==topic)return;
+          if(m.event==='phx_reply'&&m.ref==='1'){
+            if(m.payload?.status!=='ok'){ws.close();return;}
+            clearTimeout(joinTimer);joined=true;reconnectDelay=1000;status(state,error);sync(); // close the snapshot/subscription race
+          }else if(m.event==='broadcast'&&m.payload?.event==='changed'){sync();}
+          else if(m.event==='phx_error'||m.event==='phx_close')ws.close();
+        }catch{}
+      };
+      ws.onerror=()=>{try{ws.close()}catch{}};
+      ws.onclose=()=>{if(socket!==ws)return;socket=null;joined=false;heartbeatRef=null;clearTimeout(beat);clearTimeout(joinTimer);status(state,error);scheduleReconnect()};
+    }
+    function scheduleReconnect(){
+      if(!started||!key||!relay||root.document?.hidden)return;
+      clearTimeout(reconnectTimer);reconnectTimer=setTimeout(()=>{reconnectTimer=null;openSocket()},reconnectDelay);reconnectDelay=Math.min(reconnectDelay*2,60000);
+    }
+    function resume(){if(!started)return;sync();if(relay&&!socket){clearTimeout(reconnectTimer);reconnectTimer=null;openSocket()}}
+    function visibility(){if(!root.document?.hidden)resume();else{clearTimeout(reconnectTimer);reconnectTimer=null;const old=socket;socket=null;joined=false;heartbeatRef=null;clearTimeout(beat);clearTimeout(joinTimer);if(old)try{old.close()}catch{}}}
+    function start(){if(started)return;started=true;root.addEventListener?.('online',resume);root.addEventListener?.('pageshow',resume);root.document?.addEventListener('visibilitychange',visibility);status(key?'pending':'local');sync();}
+    function stop(){started=false;releaseRelay();clearTimeout(retryTimer);root.removeEventListener?.('online',resume);root.removeEventListener?.('pageshow',resume);root.document?.removeEventListener?.('visibilitychange',visibility);}
+    return {start,stop,sync,record,pair,disconnect,newKey:uid,key:()=>key,info:()=>({state,error,paired:!!key,pending:pending.length,live:joined}),link:base=>key?base+'#'+key:'',normalize:norm};
+  }
+  root.KitchenShoppingSync={create,clean,cleanState,display,diff,normalize:norm,uid};
+})(typeof window==='undefined'?globalThis:window);
+
+</script>
+<script>
+/* Catalog local Kitchen Hub, Romanian, searchable without internet. */
+(function(root){
+const rows=[["Roșii","Legume și verdețuri"],["Roșii cherry","Legume și verdețuri"],["Roșii la conservă","Legume și verdețuri"],["Roșii pasate","Legume și verdețuri"],["Pastă de roșii","Legume și verdețuri"],["Suc de roșii","Legume și verdețuri"],["Castraveți","Legume și verdețuri"],["Castraveți murați","Legume și verdețuri"],["Ardei gras","Legume și verdețuri"],["Ardei copt","Legume și verdețuri"],["Ardei iute","Legume și verdețuri"],["Ceapă","Legume și verdețuri"],["Ceapă roșie","Legume și verdețuri"],["Ceapă verde","Legume și verdețuri"],["Praz","Legume și verdețuri"],["Usturoi","Legume și verdețuri"],["Usturoi granulat","Legume și verdețuri"],["Morcovi","Legume și verdețuri"],["Cartofi","Legume și verdețuri"],["Cartofi dulci","Legume și verdețuri"],["Dovlecei","Legume și verdețuri"],["Dovleac","Legume și verdețuri"],["Vinete","Legume și verdețuri"],["Broccoli","Legume și verdețuri"],["Conopidă","Legume și verdețuri"],["Varză albă","Legume și verdețuri"],["Varză roșie","Legume și verdețuri"],["Varză murată","Legume și verdețuri"],["Varză de Bruxelles","Legume și verdețuri"],["Spanac","Legume și verdețuri"],["Rucola","Legume și verdețuri"],["Salată verde","Legume și verdețuri"],["Mix de salată","Legume și verdețuri"],["Kale","Legume și verdețuri"],["Țelină rădăcină","Legume și verdețuri"],["Țelină apio","Legume și verdețuri"],["Păstârnac","Legume și verdețuri"],["Pătrunjel rădăcină","Legume și verdețuri"],["Ridichi","Legume și verdețuri"],["Sfeclă roșie","Legume și verdețuri"],["Ciuperci","Legume și verdețuri"],["Ciuperci pleurotus","Legume și verdețuri"],["Porumb","Legume și verdețuri"],["Fasole verde","Legume și verdețuri"],["Mazăre","Legume și verdețuri"],["Hrean","Legume și verdețuri"],["Sparanghel","Legume și verdețuri"],["Anghinare","Legume și verdețuri"],["Măsline","Legume și verdețuri"],["Capere","Legume și verdețuri"],["Pătrunjel","Legume și verdețuri"],["Mărar","Legume și verdețuri"],["Coriandru proaspăt","Legume și verdețuri"],["Busuioc proaspăt","Legume și verdețuri"],["Mentă","Legume și verdețuri"],["Leuștean","Legume și verdețuri"],["Oregano proaspăt","Legume și verdețuri"],["Legume mixte","Legume și verdețuri"],["Lămâie","Fructe"],["Lime","Fructe"],["Portocale","Fructe"],["Mandarine","Fructe"],["Grepfrut","Fructe"],["Avocado","Fructe"],["Banane","Fructe"],["Mere","Fructe"],["Pere","Fructe"],["Căpșuni","Fructe"],["Afine","Fructe"],["Zmeură","Fructe"],["Mure","Fructe"],["Fructe de pădure","Fructe"],["Cireșe","Fructe"],["Vișine","Fructe"],["Piersici","Fructe"],["Nectarine","Fructe"],["Caise","Fructe"],["Prune","Fructe"],["Mango","Fructe"],["Ananas","Fructe"],["Kiwi","Fructe"],["Rodie","Fructe"],["Pepene","Fructe"],["Struguri","Fructe"],["Curmale","Fructe"],["Stafide","Fructe"],["Smochine","Fructe"],["Fructe proaspete","Fructe"],["Piept de pui","Carne și mezeluri"],["Piept de pui afumat","Carne și mezeluri"],["Pulpe de pui","Carne și mezeluri"],["Pui întreg","Carne și mezeluri"],["Piept de curcan","Carne și mezeluri"],["Piept de curcan afumat","Carne și mezeluri"],["Carne tocată de curcan","Carne și mezeluri"],["Carne tocată de pui","Carne și mezeluri"],["Pulpe de curcan","Carne și mezeluri"],["Curcan","Carne și mezeluri"],["Piept de rață","Carne și mezeluri"],["Mușchi de porc","Carne și mezeluri"],["Cotlet de porc","Carne și mezeluri"],["Carne de porc","Carne și mezeluri"],["Mușchi file","Carne și mezeluri"],["Șuncă","Carne și mezeluri"],["Bacon","Carne și mezeluri"],["Prosciutto","Carne și mezeluri"],["Carne tocată de vită","Carne și mezeluri"],["Carne tocată mixtă","Carne și mezeluri"],["Carne de vită","Carne și mezeluri"],["Mușchi de vită","Carne și mezeluri"],["Ficat de pui","Carne și mezeluri"],["Cârnați","Carne și mezeluri"],["Chorizo","Carne și mezeluri"],["Salam","Carne și mezeluri"],["Pastramă","Carne și mezeluri"],["Somon","Pește și fructe de mare"],["Somon afumat","Pește și fructe de mare"],["Ton la conservă","Pește și fructe de mare"],["Ton proaspăt","Pește și fructe de mare"],["Cod","Pește și fructe de mare"],["Merluciu","Pește și fructe de mare"],["Păstrăv","Pește și fructe de mare"],["Macrou","Pește și fructe de mare"],["Sardine","Pește și fructe de mare"],["Hering","Pește și fructe de mare"],["Doradă","Pește și fructe de mare"],["Biban","Pește și fructe de mare"],["Pește alb","Pește și fructe de mare"],["Pește","Pește și fructe de mare"],["Creveți","Pește și fructe de mare"],["Calamar","Pește și fructe de mare"],["Midii","Pește și fructe de mare"],["Fructe de mare","Pește și fructe de mare"],["Ouă","Ouă și lactate"],["Albuș de ou","Ouă și lactate"],["Gălbenuș de ou","Ouă și lactate"],["Lapte de vacă","Ouă și lactate"],["Lapte fără lactoză","Ouă și lactate"],["Iaurt grecesc","Ouă și lactate"],["Iaurt simplu","Ouă și lactate"],["Skyr","Ouă și lactate"],["Kefir","Ouă și lactate"],["Lapte bătut","Ouă și lactate"],["Sana","Ouă și lactate"],["Smântână","Ouă și lactate"],["Brânză de vaci","Ouă și lactate"],["Cottage cheese","Ouă și lactate"],["Quark","Ouă și lactate"],["Cremă de brânză","Ouă și lactate"],["Telemea","Ouă și lactate"],["Feta","Ouă și lactate"],["Mozzarella","Ouă și lactate"],["Parmezan","Ouă și lactate"],["Ricotta","Ouă și lactate"],["Cașcaval","Ouă și lactate"],["Brânză de capră","Ouă și lactate"],["Brânză de burduf","Ouă și lactate"],["Brânză maturată","Ouă și lactate"],["Brânză proaspătă","Ouă și lactate"],["Brânză","Ouă și lactate"],["Halloumi","Ouă și lactate"],["Mascarpone","Ouă și lactate"],["Unt","Ouă și lactate"],["Lapte condensat","Ouă și lactate"],["Frișcă lichidă","Ouă și lactate"],["Pâine integrală","Cereale, pâine și făinoase"],["Pâine de secară","Cereale, pâine și făinoase"],["Pâine proteică","Cereale, pâine și făinoase"],["Pâine albă","Cereale, pâine și făinoase"],["Lipie integrală","Cereale, pâine și făinoase"],["Lipie","Cereale, pâine și făinoase"],["Chifle","Cereale, pâine și făinoase"],["Crackers","Cereale, pâine și făinoase"],["Pesmet integral","Cereale, pâine și făinoase"],["Pesmet","Cereale, pâine și făinoase"],["Foi de plăcintă","Cereale, pâine și făinoase"],["Aluat foietaj","Cereale, pâine și făinoase"],["Orez","Cereale, pâine și făinoase"],["Orez integral","Cereale, pâine și făinoase"],["Orez basmati","Cereale, pâine și făinoase"],["Orez jasmine","Cereale, pâine și făinoase"],["Quinoa","Cereale, pâine și făinoase"],["Bulgur","Cereale, pâine și făinoase"],["Cuscus","Cereale, pâine și făinoase"],["Hrișcă","Cereale, pâine și făinoase"],["Mei","Cereale, pâine și făinoase"],["Orz","Cereale, pâine și făinoase"],["Paste integrale","Cereale, pâine și făinoase"],["Paste","Cereale, pâine și făinoase"],["Tăiței","Cereale, pâine și făinoase"],["Fulgi de ovăz","Cereale, pâine și făinoase"],["Fulgi de secară","Cereale, pâine și făinoase"],["Musli","Cereale, pâine și făinoase"],["Granola","Cereale, pâine și făinoase"],["Făină albă de grâu","Cereale, pâine și făinoase"],["Făină integrală","Cereale, pâine și făinoase"],["Făină de ovăz","Cereale, pâine și făinoase"],["Făină de migdale","Cereale, pâine și făinoase"],["Făină de năut","Cereale, pâine și făinoase"],["Făină de cocos","Cereale, pâine și făinoase"],["Făină de secară","Cereale, pâine și făinoase"],["Făină de orez","Cereale, pâine și făinoase"],["Făină de hrișcă","Cereale, pâine și făinoase"],["Făină de alac","Cereale, pâine și făinoase"],["Mălai","Cereale, pâine și făinoase"],["Griș","Cereale, pâine și făinoase"],["Amidon de porumb","Cereale, pâine și făinoase"],["Tapioca","Cereale, pâine și făinoase"],["Năut","Leguminoase și alternative vegetale"],["Fasole albă","Leguminoase și alternative vegetale"],["Fasole roșie","Leguminoase și alternative vegetale"],["Fasole neagră","Leguminoase și alternative vegetale"],["Fasole boabe","Leguminoase și alternative vegetale"],["Linte","Leguminoase și alternative vegetale"],["Linte roșie","Leguminoase și alternative vegetale"],["Linte verde","Leguminoase și alternative vegetale"],["Edamame","Leguminoase și alternative vegetale"],["Tofu","Leguminoase și alternative vegetale"],["Tofu afumat","Leguminoase și alternative vegetale"],["Tempeh","Leguminoase și alternative vegetale"],["Hummus","Leguminoase și alternative vegetale"],["Lapte de migdale","Leguminoase și alternative vegetale"],["Lapte de cocos","Leguminoase și alternative vegetale"],["Lapte de ovăz","Leguminoase și alternative vegetale"],["Lapte de soia","Leguminoase și alternative vegetale"],["Lapte vegetal","Leguminoase și alternative vegetale"],["Iaurt vegetal","Leguminoase și alternative vegetale"],["Nuci","Nuci și semințe"],["Migdale","Nuci și semințe"],["Alune de pădure","Nuci și semințe"],["Arahide","Nuci și semințe"],["Caju","Nuci și semințe"],["Fistic","Nuci și semințe"],["Nuci pecan","Nuci și semințe"],["Nuci de macadamia","Nuci și semințe"],["Nuci de Brazilia","Nuci și semințe"],["Semințe de chia","Nuci și semințe"],["Semințe de in","Nuci și semințe"],["Semințe de dovleac","Nuci și semințe"],["Semințe de floarea-soarelui","Nuci și semințe"],["Semințe de susan","Nuci și semințe"],["Semințe de cânepă","Nuci și semințe"],["Semințe de mac","Nuci și semințe"],["Fulgi de cocos","Nuci și semințe"],["Psyllium","Nuci și semințe"],["Tărâțe de ovăz","Nuci și semințe"],["Unt de arahide","Nuci și semințe"],["Unt de migdale","Nuci și semințe"],["Unt de caju","Nuci și semințe"],["Tahini","Nuci și semințe"],["Ulei de măsline","Uleiuri și sosuri"],["Ulei de floarea-soarelui","Uleiuri și sosuri"],["Ulei de cocos","Uleiuri și sosuri"],["Ulei de avocado","Uleiuri și sosuri"],["Ulei de susan","Uleiuri și sosuri"],["Ulei de rapiță","Uleiuri și sosuri"],["Ulei vegetal","Uleiuri și sosuri"],["Spray de ulei","Uleiuri și sosuri"],["Oțet","Uleiuri și sosuri"],["Oțet de mere","Uleiuri și sosuri"],["Oțet balsamic","Uleiuri și sosuri"],["Oțet de vin","Uleiuri și sosuri"],["Muștar","Uleiuri și sosuri"],["Sos de soia","Uleiuri și sosuri"],["Sos Worcestershire","Uleiuri și sosuri"],["Sos de roșii","Uleiuri și sosuri"],["Sos pesto","Uleiuri și sosuri"],["Sos de pește","Uleiuri și sosuri"],["Sos iute","Uleiuri și sosuri"],["Maioneză","Uleiuri și sosuri"],["Ketchup","Uleiuri și sosuri"],["Sos BBQ","Uleiuri și sosuri"],["Borș","Uleiuri și sosuri"],["Supă de legume","Uleiuri și sosuri"],["Supă de pui","Uleiuri și sosuri"],["Supă de vită","Uleiuri și sosuri"],["Sos buffalo","Uleiuri și sosuri"],["Sos teriyaki","Uleiuri și sosuri"],["Sare","Condimente și ingrediente de bază"],["Piper","Condimente și ingrediente de bază"],["Boia dulce","Condimente și ingrediente de bază"],["Boia afumată","Condimente și ingrediente de bază"],["Boia iute","Condimente și ingrediente de bază"],["Fulgi de chili","Condimente și ingrediente de bază"],["Oregano","Condimente și ingrediente de bază"],["Cimbru","Condimente și ingrediente de bază"],["Busuioc uscat","Condimente și ingrediente de bază"],["Chimion","Condimente și ingrediente de bază"],["Chimen","Condimente și ingrediente de bază"],["Coriandru măcinat","Condimente și ingrediente de bază"],["Șofran","Condimente și ingrediente de bază"],["Turmeric","Condimente și ingrediente de bază"],["Curry","Condimente și ingrediente de bază"],["Ghimbir proaspăt","Condimente și ingrediente de bază"],["Ghimbir pudră","Condimente și ingrediente de bază"],["Foi de dafin","Condimente și ingrediente de bază"],["Rozmarin","Condimente și ingrediente de bază"],["Scorțișoară","Condimente și ingrediente de bază"],["Nucșoară","Condimente și ingrediente de bază"],["Cardamom","Condimente și ingrediente de bază"],["Cuișoare","Condimente și ingrediente de bază"],["Anason","Condimente și ingrediente de bază"],["Ceapă pudră","Condimente și ingrediente de bază"],["Mărar uscat","Condimente și ingrediente de bază"],["Mix de condimente","Condimente și ingrediente de bază"],["Apă","Condimente și ingrediente de bază"],["Praf de copt","Condimente și ingrediente de bază"],["Bicarbonat","Condimente și ingrediente de bază"],["Drojdie","Condimente și ingrediente de bază"],["Drojdie inactivă","Condimente și ingrediente de bază"],["Gelatină","Condimente și ingrediente de bază"],["Agar-agar","Condimente și ingrediente de bază"],["Cacao","Dulciuri și alte ingrediente"],["Ciocolată neagră","Dulciuri și alte ingrediente"],["Ciocolată","Dulciuri și alte ingrediente"],["Miere","Dulciuri și alte ingrediente"],["Sirop de agave","Dulciuri și alte ingrediente"],["Sirop de arțar","Dulciuri și alte ingrediente"],["Sirop fără zahăr","Dulciuri și alte ingrediente"],["Eritritol","Dulciuri și alte ingrediente"],["Stevia","Dulciuri și alte ingrediente"],["Xilitol","Dulciuri și alte ingrediente"],["Îndulcitor","Dulciuri și alte ingrediente"],["Zahăr","Dulciuri și alte ingrediente"],["Esență de vanilie","Dulciuri și alte ingrediente"],["Esență de rom","Dulciuri și alte ingrediente"],["Esență de migdale","Dulciuri și alte ingrediente"],["Esență de lămâie","Dulciuri și alte ingrediente"],["Pudră proteică","Dulciuri și alte ingrediente"],["Cafea","Dulciuri și alte ingrediente"],["Ceai","Dulciuri și alte ingrediente"],["Gem fără zahăr","Dulciuri și alte ingrediente"],["Gem","Dulciuri și alte ingrediente"],["Biscuiți","Dulciuri și alte ingrediente"],["Fulgi de ciocolată","Dulciuri și alte ingrediente"],["Gheață","Dulciuri și alte ingrediente"],["Clementine","Fructe și fructe uscate"],["Pepene roșu","Fructe și fructe uscate"],["Pepene galben","Fructe și fructe uscate"],["Rodii","Fructe și fructe uscate"],["Baghete","Pâine și cereale"],["Lipii","Pâine și cereale"],["Tortilla","Pâine și cereale"],["Crutoane","Pâine și cereale"],["Muesli","Pâine și cereale"],["Cereale pentru mic dejun","Pâine și cereale"],["Napolitane","Pâine și cereale"],["Covrigei","Pâine și cereale"],["Apă plată","Băuturi"],["Apă minerală","Băuturi"],["Cafea boabe","Băuturi"],["Cafea măcinată","Băuturi"],["Cafea instant","Băuturi"],["Suc de fructe","Băuturi"],["Limonadă","Băuturi"],["Sirop","Băuturi"],["Ciocolată caldă","Băuturi"],["Legume congelate","Alimente congelate"],["Fructe congelate","Alimente congelate"],["Cartofi congelați","Alimente congelate"],["Pește congelat","Alimente congelate"],["Pizza congelată","Alimente congelate"],["Înghețată","Alimente congelate"],["Cuburi de gheață","Alimente congelate"],["Conservă de ton","Conserve și gustări"],["Conservă de sardine","Conserve și gustări"],["Conservă de porumb","Conserve și gustări"],["Conservă de fasole","Conserve și gustări"],["Conservă de năut","Conserve și gustări"],["Murături","Conserve și gustări"],["Zacuscă","Conserve și gustări"],["Dulceață","Conserve și gustări"],["Compot","Conserve și gustări"],["Batoane de cereale","Conserve și gustări"],["Popcorn","Conserve și gustări"],["Chipsuri","Conserve și gustări"],["Bomboane","Conserve și gustări"],["Alune","Conserve și gustări"],["Detergent de vase","Curățenie"],["Tablete pentru mașina de spălat vase","Curățenie"],["Sare pentru mașina de spălat vase","Curățenie"],["Soluție de clătire vase","Curățenie"],["Bureți de vase","Curățenie"],["Perie de vase","Curățenie"],["Lavete","Curățenie"],["Lavete din microfibră","Curățenie"],["Mănuși menajere","Curățenie"],["Detergent universal","Curățenie"],["Degresant","Curățenie"],["Soluție pentru geamuri","Curățenie"],["Detergent pentru podele","Curățenie"],["Soluție pentru baie","Curățenie"],["Soluție pentru WC","Curățenie"],["Pastile pentru WC","Curățenie"],["Soluție anticalcar","Curățenie"],["Dezinfectant pentru suprafețe","Curățenie"],["Înălbitor","Curățenie"],["Soluție pentru cuptor","Curățenie"],["Soluție pentru inox","Curățenie"],["Soluție pentru mobilă","Curățenie"],["Soluție pentru țevi","Curățenie"],["Perie WC","Curățenie"],["Mop","Curățenie"],["Rezerve pentru mop","Curățenie"],["Mătură","Curățenie"],["Făraș","Curățenie"],["Saci pentru aspirator","Curățenie"],["Filtru aspirator","Curățenie"],["Odorizant de cameră","Curățenie"],["Detergent de rufe","Spălarea rufelor"],["Detergent lichid","Spălarea rufelor"],["Detergent pudră","Spălarea rufelor"],["Capsule de detergent","Spălarea rufelor"],["Balsam de rufe","Spălarea rufelor"],["Detergent pentru rufe colorate","Spălarea rufelor"],["Detergent pentru rufe albe","Spălarea rufelor"],["Soluție pentru pete","Spălarea rufelor"],["Șervețele antitransfer culoare","Spălarea rufelor"],["Săculeți pentru rufe","Spălarea rufelor"],["Clești de rufe","Spălarea rufelor"],["Apă distilată","Spălarea rufelor"],["Parfum de rufe","Spălarea rufelor"],["Hârtie igienică","Igienă și îngrijire"],["Șervețele umede","Igienă și îngrijire"],["Șervețele nazale","Igienă și îngrijire"],["Săpun solid","Igienă și îngrijire"],["Săpun lichid","Igienă și îngrijire"],["Gel de duș","Igienă și îngrijire"],["Șampon","Igienă și îngrijire"],["Balsam de păr","Igienă și îngrijire"],["Mască de păr","Igienă și îngrijire"],["Pastă de dinți","Igienă și îngrijire"],["Periuță de dinți","Igienă și îngrijire"],["Ață dentară","Igienă și îngrijire"],["Apă de gură","Igienă și îngrijire"],["Deodorant","Igienă și îngrijire"],["Antiperspirant","Igienă și îngrijire"],["Cremă de mâini","Igienă și îngrijire"],["Cremă de față","Igienă și îngrijire"],["Loțiune de corp","Igienă și îngrijire"],["Cremă de protecție solară","Igienă și îngrijire"],["Balsam de buze","Igienă și îngrijire"],["Dischete demachiante","Igienă și îngrijire"],["Demachiant","Igienă și îngrijire"],["Apă micelară","Igienă și îngrijire"],["Bețișoare de urechi","Igienă și îngrijire"],["Absorbante","Igienă și îngrijire"],["Tampoane","Igienă și îngrijire"],["Lame de ras","Igienă și îngrijire"],["Spumă de ras","Igienă și îngrijire"],["Aparat de ras","Igienă și îngrijire"],["Aftershave","Igienă și îngrijire"],["Pieptene","Igienă și îngrijire"],["Perie de păr","Igienă și îngrijire"],["Elastice de păr","Igienă și îngrijire"],["Pilă de unghii","Igienă și îngrijire"],["Forfecuță de unghii","Igienă și îngrijire"],["Gel dezinfectant pentru mâini","Igienă și îngrijire"],["Prosoape de hârtie","Bucătărie și consumabile"],["Șervețele de masă","Bucătărie și consumabile"],["Folie de aluminiu","Bucătărie și consumabile"],["Folie alimentară","Bucătărie și consumabile"],["Hârtie de copt","Bucătărie și consumabile"],["Pungi alimentare","Bucătărie și consumabile"],["Pungi cu fermoar","Bucătărie și consumabile"],["Pungi pentru congelator","Bucătărie și consumabile"],["Saci de gunoi","Bucătărie și consumabile"],["Pungi de cumpărături","Bucătărie și consumabile"],["Filtre de cafea","Bucătărie și consumabile"],["Decalcifiant pentru espressor","Bucătărie și consumabile"],["Tablete de curățare espressor","Bucătărie și consumabile"],["Filtru de apă","Bucătărie și consumabile"],["Cutii pentru alimente","Bucătărie și consumabile"],["Pahare de unică folosință","Bucătărie și consumabile"],["Farfurii de unică folosință","Bucătărie și consumabile"],["Scobitori","Bucătărie și consumabile"],["Frigărui din lemn","Bucătărie și consumabile"],["Paie de băut","Bucătărie și consumabile"],["Brichete","Bucătărie și consumabile"],["Chibrituri","Bucătărie și consumabile"],["Baterii AA","Casă și diverse"],["Baterii AAA","Casă și diverse"],["Becuri LED","Casă și diverse"],["Prelungitor","Casă și diverse"],["Bandă adezivă","Casă și diverse"],["Lipici","Casă și diverse"],["Foarfecă","Casă și diverse"],["Cablu USB","Casă și diverse"],["Încărcător","Casă și diverse"],["Lumânări","Casă și diverse"],["Lumânări parfumate","Casă și diverse"],["Saci de depozitare","Casă și diverse"],["Agățători","Casă și diverse"],["Umerașe","Casă și diverse"],["Cârlige","Casă și diverse"],["Plicuri","Casă și diverse"],["Hârtie de imprimantă","Casă și diverse"],["Pixuri","Casă și diverse"],["Creioane","Casă și diverse"],["Caiete","Casă și diverse"],["Markere","Casă și diverse"],["Bandaje","Casă și diverse"],["Plasturi","Casă și diverse"],["Comprese sterile","Casă și diverse"],["Termometru","Casă și diverse"],["Șervețele dezinfectante","Casă și diverse"],["Repelent pentru țânțari","Casă și diverse"],["Scutece","Copii"],["Chiloței de antrenament","Copii"],["Șervețele pentru bebeluși","Copii"],["Cremă pentru bebeluși","Copii"],["Gel de spălat pentru bebeluși","Copii"],["Șampon pentru copii","Copii"],["Biberon","Copii"],["Suzetă","Copii"],["Formulă de lapte","Copii"],["Piureuri pentru bebeluși","Copii"],["Hrană pentru câini","Animale de companie"],["Hrană pentru pisici","Animale de companie"],["Recompense pentru câini","Animale de companie"],["Recompense pentru pisici","Animale de companie"],["Nisip pentru litieră","Animale de companie"],["Saci pentru excremente","Animale de companie"],["Șampon pentru animale","Animale de companie"],["Pernuțe absorbante","Animale de companie"],["Jucării pentru animale","Animale de companie"],["Cozonac","Sărbători și Crăciun"],["Pască","Sărbători și Crăciun"],["Sarmale","Sărbători și Crăciun"],["Turtă dulce","Sărbători și Crăciun"],["Rahat","Sărbători și Crăciun"],["Piftie","Sărbători și Crăciun"],["Salată de boeuf","Sărbători și Crăciun"],["Cârnați de casă","Sărbători și Crăciun"],["Tobă","Sărbători și Crăciun"],["Jumări","Sărbători și Crăciun"],["Stafide pentru cozonac","Sărbători și Crăciun"],["Rahat pentru cozonac","Sărbători și Crăciun"],["Brad de Crăciun","Sărbători și Crăciun"],["Globuri","Sărbători și Crăciun"],["Beteală","Sărbători și Crăciun"],["Instalație luminițe","Sărbători și Crăciun"],["Luminițe de brad","Sărbători și Crăciun"],["Lumânări de Crăciun","Sărbători și Crăciun"],["Hârtie de împachetat","Sărbători și Crăciun"],["Ambalaj cadou","Sărbători și Crăciun"],["Fundițe cadou","Sărbători și Crăciun"],["Pungi cadou","Sărbători și Crăciun"],["Felicitări","Sărbători și Crăciun"],["Bere","Alcool și băuturi"],["Vin roșu","Alcool și băuturi"],["Vin alb","Alcool și băuturi"],["Vin spumant","Alcool și băuturi"],["Șampanie","Alcool și băuturi"],["Prosecco","Alcool și băuturi"],["Vodcă","Alcool și băuturi"],["Whisky","Alcool și băuturi"],["Țuică","Alcool și băuturi"],["Pălincă","Alcool și băuturi"],["Rom","Alcool și băuturi"],["Lichior","Alcool și băuturi"],["Vin fiert condimente","Alcool și băuturi"],["Burete de vase","Curățenie"],["Soluție de geamuri","Curățenie"],["Praf de curățat","Curățenie"],["Detergent de pardoseală","Curățenie"],["Odorizant WC","Curățenie"],["Soluție WC","Curățenie"],["Tablete mașină de spălat vase","Curățenie"],["Pungi de congelator","Bucătărie și consumabile"],["Pungi pentru sandvișuri","Bucătărie și consumabile"],["Mămăligă","Cereale, pâine și făinoase"],["Parizer","Carne și mezeluri"],["Pateu","Conserve și gustări"],["Vată","Igienă și îngrijire"],["Ață de dinți","Igienă și îngrijire"]];
+const aliases={"Detergent de vase": "lichid vase sapun vase detergent vase", "Hârtie igienică": "hartie wc role wc", "Prosoape de hârtie": "rola bucatarie hartie bucatarie", "Pastă de dinți": "pasta dinti", "Periuță de dinți": "periuta dinti", "Soluție pentru WC": "detergent toaleta curatare wc", "Săpun lichid": "sapun maini", "Detergent de rufe": "detergent haine detergent masina spalat", "Balsam de rufe": "balsam haine", "Gel de duș": "gel dus", "Șampon": "sampon", "Saci de gunoi": "pungi gunoi sac menajer", "Tablete pentru mașina de spălat vase": "capsule vase pastile vase", "Lapte de vacă": "lapte", "Apă minerală": "apa carbogazoasa", "Piept de pui": "pui"};
+const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim().replace(/\s+/g,' ');
+const data=rows.map(([name,category])=>({name,category,label:norm(name),hay:norm(name+' '+(aliases[name]||'')+' '+category)}));
+function search(query,limit=8){
+ const q=norm(query);if(!q)return [];
+ const words=q.split(' ');
+ return data.map(x=>({x,rank:x.label===q?0:x.label.startsWith(q)?1:x.label.split(' ').some(w=>w.startsWith(q))?2:x.label.includes(q)?3:words.every(w=>x.hay.includes(w))?4:99}))
+ .filter(v=>v.rank<99).sort((a,b)=>a.rank-b.rank||a.x.name.length-b.x.name.length||a.x.name.localeCompare(b.x.name,'ro')).slice(0,limit).map(({x})=>({name:x.name,category:x.category}));
+}
+root.KitchenProducts={search,count:data.length};
+})(typeof window==='undefined'?globalThis:window);
+
+</script>
+<script>
+(function(){
+'use strict';
+const API='https://govcjshowxfmsuoicthe.supabase.co/functions/v1/kitchen-shopping';
+const HEX=/^[a-f0-9]{32}$/;
+const $=s=>document.querySelector(s);
+const E=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const load=(k,d)=>{try{const v=JSON.parse(localStorage.getItem('kh.phone.'+k));return v??d}catch{return d}};
+const save=(k,v)=>{try{localStorage.setItem('kh.phone.'+k,JSON.stringify(v))}catch{}};
+let S=KitchenShoppingSync.cleanState(load('state',null)),cur=load('cur','main'),edit=null,sug=[];
+const persist=()=>save('state',S);
+const engine=KitchenShoppingSync.create({
+  endpoint:API,storagePrefix:'kh.phone.sync.',
+  getState:()=>S,
+  setState:n=>{S=n;persist();if(!S.lists.some(l=>l.id===cur)){cur='main';save('cur',cur)}if(!edit)draw()},
+  onStatus:info=>status(info)
+});
+const L=()=>S.lists.find(l=>l.id===cur)||S.lists[0];
+const items=()=>S.items[L().id]||(S.items[L().id]=[]);
+const touch=()=>{persist();engine.record();draw()};
+const uid=()=>KitchenShoppingSync.uid().slice(0,24);
+function status(i){
+  const el=$('#st');if(!el)return;
+  const t={local:'Neconectat',online:i.live?'Conectat live':'Sincronizat',offline:'Offline · se trimite când revine netul',pending:'Se sincronizează…',syncing:'Se verifică…'};
+  el.dataset.s=i.state;$('#stt').textContent=t[i.state]||'';
+}
+function err(m){const e=$('#err');e.textContent=m||'';if(m)setTimeout(()=>{if(e.textContent===m)e.textContent=''},4000)}
+function suggestions(v){
+  const q=(v||'').trim();
+  sug=q.length>=2&&window.KitchenProducts?window.KitchenProducts.search(q,6):[];
+  const box=$('#sug');if(box)box.innerHTML=sug.map((x,i)=>'<button type="button" data-i="'+i+'">'+E(x.name)+'<small>'+E(x.category)+'</small></button>').join('');
+}
+function addItem(text){
+  text=String(text||'').trim().replace(/\s+/g,' ');if(!text||text.length>150)return;
+  const n=KitchenShoppingSync.normalize,a=items(),ex=a.find(x=>n(x.text)===n(text));
+  if(ex)ex.done=false;else a.push({id:uid(),text,done:false});
+  touch();setTimeout(()=>{const i=$('#in');if(i)i.focus()},0);
+}
+function draw(){
+  const app=$('#app');
+  if(!engine.key()){
+    app.innerHTML='<div class="setup"><strong>Conectează lista familiei</strong><p>Deschide linkul sau scanează codul QR de pe tabletă. Sau scrie aici codul de 32 de caractere.</p><form class="row" id="pair"><input id="code" maxlength="32" placeholder="Cod de 32 de caractere" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="btn p">Conectează</button></form></div>';
+    $('#title').textContent='Cumpărături';
+    $('#pair').onsubmit=e=>{e.preventDefault();try{engine.pair($('#code').value);location.hash=engine.key();draw()}catch(x){err(x.message)}};
+    return;
+  }
+  const l=L(),a=items(),open=a.filter(x=>!x.done).length;
+  $('#title').textContent=l.name;
+  let h='<div class="chips">'+S.lists.map(x=>{const n=(S.items[x.id]||[]).filter(i=>!i.done).length;return '<button class="chip '+(x.id===l.id?'on':'')+'" data-l="'+E(x.id)+'">'+E(x.name)+' · '+n+'</button>'}).join('')+'<button class="chip add" data-act="new">+ Listă nouă</button></div>';
+  if(edit){
+    h+='<form class="row" id="lf"><input id="ln" maxlength="40" required autocomplete="off" placeholder="'+(edit==='new'?'Numele listei (ex. Crăciun)':'Numele listei')+'" value="'+(edit==='rename'?E(l.name):'')+'"><button class="btn p">'+(edit==='new'?'Creează':'Salvează')+'</button><button type="button" class="btn" data-act="cancel">Anulează</button></form>';
+  }else{
+    h+='<div class="bar"><button class="btn" data-act="rename">Redenumește</button>'+(l.id!=='main'?'<button class="btn d" data-act="del">Șterge lista</button>':'')+'</div>';
+    h+='<form class="row" id="af"><input id="in" maxlength="150" required autocomplete="off" placeholder="Adaugă un produs…"><button class="btn p">Adaugă</button></form><div class="sug" id="sug"></div>';
+    h+='<div class="cnt">'+open+' de cumpărat'+(a.some(x=>x.done)?' · <a href="#" data-act="clear" style="color:var(--g)">șterge bifate</a>':'')+'</div>';
+    h+=a.length?a.map(x=>'<div class="item '+(x.done?'done':'')+'"><input type="checkbox" data-c="'+E(x.id)+'" '+(x.done?'checked':'')+' aria-label="Bifează '+E(x.text)+'"><span>'+E(x.text)+'</span><button data-r="'+E(x.id)+'" aria-label="Șterge '+E(x.text)+'">×</button></div>').join(''):'<div class="empty">Lista este goală.</div>';
+  }
+  app.innerHTML=h;
+  if(edit){const i=$('#ln');i.focus();i.select();}
+}
+document.addEventListener('submit',e=>{
+  if(e.target.id==='af'){e.preventDefault();addItem($('#in').value)}
+  else if(e.target.id==='lf'){
+    e.preventDefault();
+    const name=$('#ln').value.trim().replace(/\s+/g,' ');if(!name)return;
+    if(S.lists.some(x=>x.id!==(edit==='rename'?cur:'')&&x.name.toLowerCase()===name.toLowerCase())){err('Există deja o listă cu acest nume.');return}
+    if(edit==='new'){const id='l'+uid().slice(0,8);S.lists.push({id,name});S.items[id]=[];cur=id;save('cur',cur)}else L().name=name;
+    edit=null;touch();
+  }
+});
+document.addEventListener('input',e=>{if(e.target.id==='in')suggestions(e.target.value)});
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-l],[data-act],[data-c],[data-r],[data-i]');if(!t)return;
+  if(t.dataset.l){cur=t.dataset.l;edit=null;save('cur',cur);draw();return}
+  if(t.dataset.i!==undefined&&sug[t.dataset.i]){addItem(sug[t.dataset.i].name);return}
+  if(t.dataset.c){const x=items().find(i=>i.id===t.dataset.c);if(x){x.done=!x.done;touch()}return}
+  if(t.dataset.r){const k=t.dataset.r;S.items[L().id]=items().filter(i=>i.id!==k);touch();return}
+  const a=t.dataset.act;
+  if(a==='new'||a==='rename'){edit=a;draw()}
+  else if(a==='cancel'){edit=null;draw()}
+  else if(a==='clear'){e.preventDefault();S.items[L().id]=items().filter(i=>!i.done);touch()}
+  else if(a==='del'){if(L().id==='main')return;if(!confirm('Ștergi lista „'+L().name+'”?'))return;const id=L().id;S.lists=S.lists.filter(x=>x.id!==id);delete S.items[id];cur='main';save('cur',cur);touch()}
+});
+// the private key travels in the link (#key) so the home-screen shortcut keeps working
+const hk=location.hash.slice(1).toLowerCase();
+try{if(HEX.test(hk)&&engine.key()!==hk)engine.pair(hk)}catch(x){err(x.message)}
+addEventListener('hashchange',()=>{const h=location.hash.slice(1).toLowerCase();try{if(HEX.test(h)&&engine.key()!==h){engine.pair(h);draw()}}catch(x){err(x.message)}});
+draw();
+engine.start();
+})();
+</script>
+</body>
+</html>
